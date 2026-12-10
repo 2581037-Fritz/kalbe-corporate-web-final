@@ -2,6 +2,3 @@ GitHub Repository URL: https://github.com/2581037-Fritz/kalbe-corporate-web-fina
 Live Vercel URL: https://kalbe-corporate-web-final.vercel.app
 Approved Original Homepage URL: https://www.kalbe.co.id/
 Custom Domain Name: https://fritzzsilaban.site
-Student Name: Ori Fritz Herbert Silaban
-Student ID (NIM): 2581037
-Faculty / Major: Fakultas Teknologi Informasi (FTI) - Teknik Informatika, UNAI
