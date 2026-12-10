@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - PT Kalbe Farma Tbk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            kalbe: {
+              green: '#007A37',
+              dark: '#005A28',
+              deep: '#00421D',
+              lime: '#6BBF2B',
+              tint: '#F2F8F4',
+              border: '#D6E6DC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-kalbe-deep text-white text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3 text-slate-200">
+        <span class="font-semibold text-white">PT Kalbe Farma Tbk (IDX: KLBF)</span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline">Innovation for a Better Life</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-200 hover:text-white transition duration-150">
+          FTI UNAI &nearr;
+        </a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-200 hover:text-white transition duration-150">
+          UNAI Website &nearr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Corporate Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Official Kalbe Logo Image -->
+        <a href="index.html" class="flex items-center focus:outline-none focus:ring-2 focus:ring-kalbe-green rounded">
+          <img src="images/logo-kalbe.png" alt="Logo PT Kalbe Farma Tbk" class="h-10 sm:h-11 md:h-12 w-auto object-contain" />
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-4 lg:gap-6">
+          
+            <a href="index.html" aria-current="page" class="px-3 py-2 text-sm font-bold text-kalbe-green border-b-2 border-kalbe-green transition duration-150">
+              Home
+            </a>
+            <a href="biodata.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Biodata
+            </a>
+            <a href="contact_us.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Contact Us
+            </a>
+            <a href="posts.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Posts
+            </a>
+            <a href="freepage.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Free Page
+            </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu navigasi"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-700 hover:text-kalbe-green hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-kalbe-green">
+          <svg id="icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1">
+      
+            <a href="index.html" aria-current="page" class="block px-3 py-2.5 rounded-md text-sm font-bold text-kalbe-green bg-kalbe-tint">
+              Home
+            </a>
+            <a href="biodata.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Biodata
+            </a>
+            <a href="contact_us.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Contact Us
+            </a>
+            <a href="posts.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Posts
+            </a>
+            <a href="freepage.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Free Page
+            </a>
+      <div class="pt-3 mt-2 border-t border-slate-100 flex items-center gap-4 px-3">
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-kalbe-green hover:underline">FTI UNAI &nearr;</a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-kalbe-green hover:underline">UNAI Website &nearr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="bg-kalbe-tint border-b border-kalbe-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-6 space-y-5">
+            <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-kalbe-green">
+              PT Kalbe Farma Tbk &bull; Sejak 1966
+            </p>
+            <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900 leading-tight tracking-tight">
+              Innovation for a Better Life
+            </h1>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Meningkatkan kesehatan untuk kehidupan yang lebih baik melalui penyediaan produk farmasi, kesehatan konsumen, nutrisi, serta layanan distribusi dan logistik terintegrasi di Indonesia maupun kawasan ASEAN.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#divisi-bisnis" class="px-5 py-3 rounded-lg bg-kalbe-green hover:bg-kalbe-dark text-white text-sm font-semibold transition duration-150">
+                Divisi Bisnis Kami
+              </a>
+              <a href="#tentang-kalbe" class="px-5 py-3 rounded-lg bg-white border border-slate-300 hover:border-kalbe-green text-slate-800 hover:text-kalbe-green text-sm font-semibold transition duration-150">
+                Tentang Perusahaan
+              </a>
+            </div>
+            <div class="pt-3 border-t border-kalbe-border flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm">
+              <span class="font-semibold text-slate-700">Tautan Kampus:</span>
+              <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="font-semibold text-kalbe-green hover:underline">
+                FTI UNAI &nearr;
+              </a>
+              <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="font-semibold text-kalbe-green hover:underline">
+                UNAI Website &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-kalbe-border bg-white shadow-sm">
+              <img src="images/hero-kalbe.jpg" alt="Inovasi Riset dan Distribusi PT Kalbe Farma Tbk" class="w-full h-auto object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Corporate Key Figures Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10 pt-8 border-t border-kalbe-border">
+          <div class="bg-white p-4 sm:p-5 rounded-lg border border-slate-200">
+            <p class="text-2xl sm:text-3xl font-extrabold text-kalbe-green">1966</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Tahun Didirikan di Jakarta</p>
+          </div>
+          <div class="bg-white p-4 sm:p-5 rounded-lg border border-slate-200">
+            <p class="text-2xl sm:text-3xl font-extrabold text-kalbe-green">4 Pilar</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Divisi Bisnis Kesehatan Terpadu</p>
+          </div>
+          <div class="bg-white p-4 sm:p-5 rounded-lg border border-slate-200">
+            <p class="text-2xl sm:text-3xl font-extrabold text-kalbe-green">1 Juta+</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Outlet Distribusi di Indonesia</p>
+          </div>
+          <div class="bg-white p-4 sm:p-5 rounded-lg border border-slate-200">
+            <p class="text-2xl sm:text-3xl font-extrabold text-kalbe-green">12.000+</p>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Karyawan Profesional</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Kalbe Section -->
+    <section id="tentang-kalbe" class="py-14 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-6 space-y-4">
+            <p class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Tentang Perusahaan</p>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-snug">
+              Perusahaan Produk Kesehatan Terbesar di Asia Tenggara
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Berawal dari sebuah garasi di Jakarta Utara pada 10 September 1966, PT Kalbe Farma Tbk tumbuh menjadi perusahaan layanan kesehatan publik yang memadukan kemampuan riset, pengembangan produk, manufaktur, hingga distribusi nasional.
+            </p>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Kalbe terus memperluas akses layanan kesehatan masyarakat melalui inovasi bioteknologi, pengembangan terapi sel punca (stem cell), diagnostik molekuler, serta layanan kesehatan berbasis digital.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+              <div class="p-4 rounded-lg border border-slate-200 bg-slate-50">
+                <h3 class="text-sm font-bold text-slate-900">Visi</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                  Menjadi perusahaan produk kesehatan Indonesia terbaik yang didukung oleh inovasi, merek yang kuat, dan manajemen yang prima.
+                </p>
+              </div>
+              <div class="p-4 rounded-lg border border-slate-200 bg-slate-50">
+                <h3 class="text-sm font-bold text-slate-900">Misi</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                  Meningkatkan kesehatan untuk kehidupan yang lebih baik (To improve health for a better life).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-xl p-6 sm:p-8 space-y-4">
+            <div class="border-b border-slate-200 pb-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Budaya Kerja</p>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 mt-1">Panca Sradha Kalbe</h3>
+            </div>
+            <ol class="divide-y divide-slate-200 text-sm text-slate-700">
+              <li class="py-3 flex items-start gap-3">
+                <span class="font-bold text-kalbe-green">01.</span>
+                <span><strong class="text-slate-900">Saling Percaya</strong> adalah perekat di antara kami.</span>
+              </li>
+              <li class="py-3 flex items-start gap-3">
+                <span class="font-bold text-kalbe-green">02.</span>
+                <span><strong class="text-slate-900">Kesadaran Penuh</strong> adalah dasar setiap tindakan kami.</span>
+              </li>
+              <li class="py-3 flex items-start gap-3">
+                <span class="font-bold text-kalbe-green">03.</span>
+                <span><strong class="text-slate-900">Inovasi</strong> adalah kunci keberhasilan kami.</span>
+              </li>
+              <li class="py-3 flex items-start gap-3">
+                <span class="font-bold text-kalbe-green">04.</span>
+                <span><strong class="text-slate-900">Bertekad untuk Menjadi yang Terbaik</strong> dan peduli terhadap sesama.</span>
+              </li>
+              <li class="py-3 flex items-start gap-3">
+                <span class="font-bold text-kalbe-green">05.</span>
+                <span><strong class="text-slate-900">Saling Keterkaitan</strong> adalah panduan hidup kami.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Divisi Bisnis Utama -->
+    <section id="divisi-bisnis" class="py-14 sm:py-20 bg-slate-50 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 space-y-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Bisnis Kami</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Empat Divisi Bisnis Terintegrasi
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            Portofolio produk dan layanan kesehatan yang mencakup obat resep, produk kesehatan konsumen, nutrisi, serta distribusi logistik.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-white rounded-lg border border-slate-200 border-t-4 border-t-kalbe-green p-6 shadow-sm hover:shadow-md transition duration-200 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="text-xs font-bold tracking-wider text-kalbe-green uppercase">01 / Prescription</span>
+              <h3 class="text-lg font-bold text-slate-900">Obat Resep</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Menyediakan rangkaian lengkap obat generik berstandar, obat bermerek, terapi onkologi, serta produk bioteknologi untuk rumah sakit dan apotek.
+              </p>
+            </div>
+            <p class="mt-5 pt-4 border-t border-slate-100 text-xs text-slate-500">
+              Produk: Brainact, Cefspan, Kalnex, Hemapo
+            </p>
+          </article>
+
+          <article class="bg-white rounded-lg border border-slate-200 border-t-4 border-t-kalbe-lime p-6 shadow-sm hover:shadow-md transition duration-200 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="text-xs font-bold tracking-wider text-kalbe-green uppercase">02 / Consumer Health</span>
+              <h3 class="text-lg font-bold text-slate-900">Produk Kesehatan</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Obat bebas (OTC), multivitamin, suplemen pemeliharaan daya tahan tubuh, serta minuman energi dan kesehatan untuk kebutuhan sehari-hari.
+              </p>
+            </div>
+            <p class="mt-5 pt-4 border-t border-slate-100 text-xs text-slate-500">
+              Produk: Promag, Mixagrip, Woods, Extra Joss
+            </p>
+          </article>
+
+          <article class="bg-white rounded-lg border border-slate-200 border-t-4 border-t-kalbe-green p-6 shadow-sm hover:shadow-md transition duration-200 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="text-xs font-bold tracking-wider text-kalbe-green uppercase">03 / Nutritionals</span>
+              <h3 class="text-lg font-bold text-slate-900">Nutrisi</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Solusi nutrisi seimbang bagi setiap tahapan usia, mulai dari bayi, anak-anak, ibu hamil dan menyusui, hingga nutrisi medis khusus.
+              </p>
+            </div>
+            <p class="mt-5 pt-4 border-t border-slate-100 text-xs text-slate-500">
+              Produk: Morinaga, Prenagen, Diabetasol, Entrasol
+            </p>
+          </article>
+
+          <article class="bg-white rounded-lg border border-slate-200 border-t-4 border-t-kalbe-lime p-6 shadow-sm hover:shadow-md transition duration-200 flex flex-col justify-between">
+            <div class="space-y-3">
+              <span class="text-xs font-bold tracking-wider text-kalbe-green uppercase">04 / Distribution</span>
+              <h3 class="text-lg font-bold text-slate-900">Distribusi &amp; Logistik</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Jaringan distribusi farmasi dan produk kesehatan terluas di Indonesia dengan dukungan sistem rantai dingin (cold-chain) terintegrasi.
+              </p>
+            </div>
+            <p class="mt-5 pt-4 border-t border-slate-100 text-xs text-slate-500">
+              Entitas: PT Enseval Putera Megatrading Tbk
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keberlanjutan & Kabar Terkini -->
+    <section class="py-14 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Keberlanjutan &amp; Berita</p>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+              Inisiatif Keberlanjutan Perusahaan
+            </h2>
+          </div>
+          <a href="freepage.html" class="text-sm font-semibold text-kalbe-green hover:underline">
+            Lihat Kalkulator Kesehatan &amp; Lokasi &rarr;
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-lg border border-slate-200 p-6 bg-white space-y-2.5 hover:border-kalbe-green transition duration-150">
+            <p class="text-xs font-semibold text-kalbe-green uppercase">Akses Kesehatan Masyarakat</p>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Program Bersama Sehatkan Bangsa</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Kegiatan pemeriksaan kesehatan gratis, edukasi pencegahan stunting, dan penyuluhan gizi keluarga bagi masyarakat di berbagai provinsi Indonesia.
+            </p>
+          </article>
+
+          <article class="rounded-lg border border-slate-200 p-6 bg-white space-y-2.5 hover:border-kalbe-green transition duration-150">
+            <p class="text-xs font-semibold text-kalbe-green uppercase">Riset &amp; Pengembangan</p>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Kalbe Innovation &amp; Stem Cell Research</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Kolaborasi riset antara perguruan tinggi dan fasilitas laboratorium Regenic untuk menghadirkan terapi regeneratif dan obat biologis dalam negeri.
+            </p>
+          </article>
+
+          <article class="rounded-lg border border-slate-200 p-6 bg-white space-y-2.5 hover:border-kalbe-green transition duration-150">
+            <p class="text-xs font-semibold text-kalbe-green uppercase">Pengelolaan Lingkungan</p>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Efisiensi Energi &amp; Manufaktur Hijau</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Pemanfaatan pembangkit listrik tenaga surya atap di fasilitas produksi serta pengolahan limbah terpadu sesuai standar lingkungan nasional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Corporate Footer -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <img src="images/logo-kalbe-white.png" alt="PT Kalbe Farma Tbk" class="h-10 w-auto object-contain" />
+          <p class="text-sm text-slate-400 leading-relaxed pt-1">
+            Perusahaan layanan kesehatan terkemuka di Indonesia yang berkomitmen meningkatkan kesehatan untuk kehidupan yang lebih baik sejak 1966.
+          </p>
+          <p class="text-xs text-slate-400">
+            Gedung Kalbe, Jl. Let. Jend. Suprapto Kav. 4, Cempaka Putih, Jakarta 10510.
+          </p>
+        </div>
+
+        <!-- Site Pages -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Navigasi Halaman</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-white transition duration-150">Home</a></li>
+            <li><a href="biodata.html" class="hover:text-white transition duration-150">Biodata</a></li>
+            <li><a href="contact_us.html" class="hover:text-white transition duration-150">Contact Us</a></li>
+            <li><a href="posts.html" class="hover:text-white transition duration-150">Posts</a></li>
+            <li><a href="freepage.html" class="hover:text-white transition duration-150">Free Page</a></li>
+          </ul>
+        </div>
+
+        <!-- External Links -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Tautan Akademik &amp; Referensi</h3>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition duration-150">
+                FTI UNAI Website &nearr;
+              </a>
+            </li>
+            <li>
+              <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition duration-150">
+                UNAI Official Website &nearr;
+              </a>
+            </li>
+            <li>
+              <a href="https://www.kalbe.co.id/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150">
+                Sumber Referensi: kalbe.co.id &nearr;
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Developer Credit -->
+        <div class="space-y-2 text-sm">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Informasi Pengembang</h3>
+          <p class="font-semibold text-white">Ori Fritz Herbert Silaban</p>
+          <p class="text-xs text-slate-400">NIM: 2581037 - Teknik Informatika (FTI UNAI)</p>
+          <p class="text-xs text-slate-400">Final Project Pemrograman Web 1</p>
+          <p class="text-xs text-emerald-300">fritzzsilaban.site</p>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 PT Kalbe Farma Tbk - Replikasi Tampilan untuk Tugas Akhir Pemrograman Web 1.</p>
+        <p>Ori Fritz Herbert Silaban (2581037)</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

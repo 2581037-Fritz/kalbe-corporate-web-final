@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - PT Kalbe Farma Tbk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            kalbe: {
+              green: '#007A37',
+              dark: '#005A28',
+              deep: '#00421D',
+              lime: '#6BBF2B',
+              tint: '#F2F8F4',
+              border: '#D6E6DC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-kalbe-deep text-white text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3 text-slate-200">
+        <span class="font-semibold text-white">PT Kalbe Farma Tbk (IDX: KLBF)</span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline">Innovation for a Better Life</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-200 hover:text-white transition duration-150">
+          FTI UNAI &nearr;
+        </a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-200 hover:text-white transition duration-150">
+          UNAI Website &nearr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Corporate Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Official Kalbe Logo Image -->
+        <a href="index.html" class="flex items-center focus:outline-none focus:ring-2 focus:ring-kalbe-green rounded">
+          <img src="images/logo-kalbe.png" alt="Logo PT Kalbe Farma Tbk" class="h-10 sm:h-11 md:h-12 w-auto object-contain" />
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-4 lg:gap-6">
+          
+            <a href="index.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Home
+            </a>
+            <a href="biodata.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Biodata
+            </a>
+            <a href="contact_us.html" aria-current="page" class="px-3 py-2 text-sm font-bold text-kalbe-green border-b-2 border-kalbe-green transition duration-150">
+              Contact Us
+            </a>
+            <a href="posts.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Posts
+            </a>
+            <a href="freepage.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+              Free Page
+            </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu navigasi"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-700 hover:text-kalbe-green hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-kalbe-green">
+          <svg id="icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1">
+      
+            <a href="index.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Home
+            </a>
+            <a href="biodata.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Biodata
+            </a>
+            <a href="contact_us.html" aria-current="page" class="block px-3 py-2.5 rounded-md text-sm font-bold text-kalbe-green bg-kalbe-tint">
+              Contact Us
+            </a>
+            <a href="posts.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Posts
+            </a>
+            <a href="freepage.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+              Free Page
+            </a>
+      <div class="pt-3 mt-2 border-t border-slate-100 flex items-center gap-4 px-3">
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-kalbe-green hover:underline">FTI UNAI &nearr;</a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-kalbe-green hover:underline">UNAI Website &nearr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-10 sm:py-14">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="space-y-1.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Formulir Registrasi</p>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Contact Us - Student Registration Form</h1>
+        <p class="text-sm text-slate-600">
+          Formulir demonstrasi front-end dengan validasi JavaScript. Gunakan data sampel fiktif saat melakukan pengujian.
+        </p>
+      </div>
+
+      <div id="form-success-banner" role="status" class="hidden p-4 rounded-lg bg-emerald-50 border border-emerald-300 text-emerald-900">
+        <p class="font-bold text-sm">Validation successful-this is a demonstration form.</p>
+        <p class="text-xs sm:text-sm mt-1">Seluruh kolom telah terisi dengan format yang valid dan formulir telah dikosongkan kembali.</p>
+      </div>
+
+      <div id="form-error-banner" role="alert" class="hidden p-4 rounded-lg bg-red-50 border border-red-300 text-red-900">
+        <p class="font-bold text-sm">Terdapat data yang belum lengkap atau tidak sesuai:</p>
+        <ul id="form-error-list" class="list-disc list-inside text-xs sm:text-sm mt-1.5 space-y-1"></ul>
+      </div>
+
+      <section class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-5 mb-6 border-b border-slate-200">
+          <h2 class="text-base sm:text-lg font-bold text-slate-900">Data Pendaftaran Mahasiswa</h2>
+          <button type="button" id="fill-sample-btn"
+            class="px-3 py-1.5 rounded-md bg-slate-100 hover:bg-kalbe-tint text-slate-700 hover:text-kalbe-green border border-slate-200 text-xs font-semibold transition duration-150">
+            Isi Data Sampel Fiktif
+          </button>
+        </div>
+
+        <form id="registration-form" novalidate class="space-y-5">
+          <div>
+            <label for="fullName" class="block text-sm font-semibold text-slate-700 mb-1">
+              Full Name <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="fullName" name="fullName" placeholder="Masukkan nama lengkap"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150" />
+            <p id="error-fullName" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+          </div>
+
+          <div>
+            <label for="nim" class="block text-sm font-semibold text-slate-700 mb-1">
+              Student ID (NIM) <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="nim" name="nim" placeholder="Contoh: 2581099"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150" />
+            <p id="error-nim" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-semibold text-slate-700 mb-1">
+              Email Address <span class="text-red-600">*</span>
+            </label>
+            <input type="email" id="email" name="email" placeholder="nama@example.com"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150" />
+            <p id="error-email" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+          </div>
+
+          <div>
+            <label for="faculty" class="block text-sm font-semibold text-slate-700 mb-1">
+              Faculty / Major <span class="text-red-600">*</span>
+            </label>
+            <select id="faculty" name="faculty"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150">
+              <option value="">-- Pilih Fakultas / Jurusan --</option>
+              <option value="FTI - Teknik Informatika">Fakultas Teknologi Informasi - Teknik Informatika</option>
+              <option value="FTI - Sistem Informasi">Fakultas Teknologi Informasi - Sistem Informasi</option>
+              <option value="FE - Akuntansi">Fakultas Ekonomi - Akuntansi</option>
+              <option value="FE - Manajemen">Fakultas Ekonomi - Manajemen</option>
+              <option value="FIK - Ilmu Keperawatan">Fakultas Ilmu Keperawatan</option>
+              <option value="FKIP - Pendidikan Bahasa Inggris">Fakultas Keguruan dan Ilmu Pendidikan</option>
+              <option value="FMIPA - Farmasi">Fakultas MIPA - Farmasi</option>
+            </select>
+            <p id="error-faculty" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="dob" class="block text-sm font-semibold text-slate-700 mb-1">
+                Date of Birth <span class="text-red-600">*</span>
+              </label>
+              <input type="date" id="dob" name="dob"
+                class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150" />
+              <p id="error-dob" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+            </div>
+
+            <div>
+              <span class="block text-sm font-semibold text-slate-700 mb-1">
+                Gender <span class="text-red-600">*</span>
+              </span>
+              <div id="gender-group" class="flex items-center gap-6 px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white">
+                <label class="inline-flex items-center gap-2 cursor-pointer text-sm text-slate-800">
+                  <input type="radio" name="gender" value="Male" class="w-4 h-4 text-kalbe-green focus:ring-kalbe-green" />
+                  <span>Male</span>
+                </label>
+                <label class="inline-flex items-center gap-2 cursor-pointer text-sm text-slate-800">
+                  <input type="radio" name="gender" value="Female" class="w-4 h-4 text-kalbe-green focus:ring-kalbe-green" />
+                  <span>Female</span>
+                </label>
+              </div>
+              <p id="error-gender" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+            </div>
+          </div>
+
+          <div>
+            <label for="address" class="block text-sm font-semibold text-slate-700 mb-1">
+              Address <span class="text-red-600">*</span>
+            </label>
+            <textarea id="address" name="address" rows="3" placeholder="Masukkan alamat lengkap"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150"></textarea>
+            <p id="error-address" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-semibold text-slate-700 mb-1">
+              Phone Number <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="phone" name="phone" inputmode="numeric" placeholder="Hanya angka, minimal 10 digit (contoh: 081234567890)"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green focus:bg-kalbe-tint/40 transition duration-150" />
+            <p id="error-phone" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+          </div>
+
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <button type="submit"
+              class="w-full sm:w-auto px-6 py-2.5 rounded-lg bg-kalbe-green hover:bg-kalbe-dark text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-kalbe-green transition duration-150">
+              Submit Registration
+            </button>
+            <button type="button" id="reset-form-btn"
+              class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium text-sm transition duration-150">
+              Reset
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('registration-form');
+      const successBanner = document.getElementById('form-success-banner');
+      const errorBanner = document.getElementById('form-error-banner');
+      const errorList = document.getElementById('form-error-list');
+      const fillSampleBtn = document.getElementById('fill-sample-btn');
+      const resetFormBtn = document.getElementById('reset-form-btn');
+
+      const fields = ['fullName', 'nim', 'email', 'faculty', 'dob', 'address', 'phone'];
+
+      function clearFieldError(fieldId) {
+        const errorEl = document.getElementById('error-' + fieldId);
+        if (errorEl) {
+          errorEl.textContent = '';
+          errorEl.classList.add('hidden');
+        }
+        if (fieldId === 'gender') {
+          const group = document.getElementById('gender-group');
+          group.classList.remove('border-red-500');
+          group.classList.add('border-slate-300');
+        } else {
+          const input = document.getElementById(fieldId);
+          if (input) {
+            input.classList.remove('border-red-500');
+            input.classList.add('border-slate-300');
+          }
+        }
+      }
+
+      function setFieldError(fieldId, message) {
+        const errorEl = document.getElementById('error-' + fieldId);
+        if (errorEl) {
+          errorEl.textContent = message;
+          errorEl.classList.remove('hidden');
+        }
+        if (fieldId === 'gender') {
+          const group = document.getElementById('gender-group');
+          group.classList.remove('border-slate-300');
+          group.classList.add('border-red-500');
+        } else {
+          const input = document.getElementById(fieldId);
+          if (input) {
+            input.classList.remove('border-slate-300');
+            input.classList.add('border-red-500');
+          }
+        }
+      }
+
+      function clearAllErrors() {
+        fields.forEach(clearFieldError);
+        clearFieldError('gender');
+        errorBanner.classList.add('hidden');
+        errorList.innerHTML = '';
+      }
+
+      fields.forEach((id) => {
+        const el = document.getElementById(id);
+        el.addEventListener('input', () => clearFieldError(id));
+        el.addEventListener('change', () => clearFieldError(id));
+      });
+      document.querySelectorAll('input[name="gender"]').forEach((radio) => {
+        radio.addEventListener('change', () => clearFieldError('gender'));
+      });
+
+      fillSampleBtn.addEventListener('click', () => {
+        clearAllErrors();
+        successBanner.classList.add('hidden');
+        document.getElementById('fullName').value = 'Budi Santoso (Sample)';
+        document.getElementById('nim').value = '2581099';
+        document.getElementById('email').value = 'budi.sample@example.com';
+        document.getElementById('faculty').value = 'FTI - Teknik Informatika';
+        document.getElementById('dob').value = '2005-08-17';
+        document.querySelector('input[name="gender"][value="Male"]').checked = true;
+        document.getElementById('address').value = 'Jl. Kolonel Masturi No. 288, Parongpong, Bandung Barat';
+        document.getElementById('phone').value = '081234567890';
+      });
+
+      resetFormBtn.addEventListener('click', () => {
+        form.reset();
+        clearAllErrors();
+        successBanner.classList.add('hidden');
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        clearAllErrors();
+        successBanner.classList.add('hidden');
+
+        const errors = [];
+        const fullName = document.getElementById('fullName').value.trim();
+        const nim = document.getElementById('nim').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const faculty = document.getElementById('faculty').value;
+        const dob = document.getElementById('dob').value;
+        const genderChecked = document.querySelector('input[name="gender"]:checked');
+        const address = document.getElementById('address').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+
+        if (!fullName) {
+          const msg = 'Full Name wajib diisi.';
+          setFieldError('fullName', msg);
+          errors.push(msg);
+        }
+
+        if (!nim) {
+          const msg = 'Student ID (NIM) wajib diisi.';
+          setFieldError('nim', msg);
+          errors.push(msg);
+        }
+
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!email) {
+          const msg = 'Email Address wajib diisi.';
+          setFieldError('email', msg);
+          errors.push(msg);
+        } else if (!emailRegex.test(email)) {
+          const msg = 'Format Email Address tidak valid (contoh: nama@domain.com).';
+          setFieldError('email', msg);
+          errors.push(msg);
+        }
+
+        if (!faculty) {
+          const msg = 'Faculty / Major wajib dipilih.';
+          setFieldError('faculty', msg);
+          errors.push(msg);
+        }
+
+        if (!dob) {
+          const msg = 'Date of Birth wajib diisi.';
+          setFieldError('dob', msg);
+          errors.push(msg);
+        }
+
+        if (!genderChecked) {
+          const msg = 'Gender (Male / Female) wajib dipilih.';
+          setFieldError('gender', msg);
+          errors.push(msg);
+        }
+
+        if (!address) {
+          const msg = 'Address wajib diisi.';
+          setFieldError('address', msg);
+          errors.push(msg);
+        }
+
+        const numericRegex = /^\d+$/;
+        if (!phone) {
+          const msg = 'Phone Number wajib diisi.';
+          setFieldError('phone', msg);
+          errors.push(msg);
+        } else if (!numericRegex.test(phone)) {
+          const msg = 'Phone Number hanya boleh berisi angka (0-9).';
+          setFieldError('phone', msg);
+          errors.push(msg);
+        } else if (phone.length < 10) {
+          const msg = 'Phone Number minimal 10 digit angka.';
+          setFieldError('phone', msg);
+          errors.push(msg);
+        }
+
+        if (errors.length > 0) {
+          errors.forEach((errText) => {
+            const li = document.createElement('li');
+            li.textContent = errText;
+            errorList.appendChild(li);
+          });
+          errorBanner.classList.remove('hidden');
+          errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+
+        form.reset();
+        successBanner.classList.remove('hidden');
+        successBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+  </script>
+
+  <!-- Corporate Footer -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <img src="images/logo-kalbe-white.png" alt="PT Kalbe Farma Tbk" class="h-10 w-auto object-contain" />
+          <p class="text-sm text-slate-400 leading-relaxed pt-1">
+            Perusahaan layanan kesehatan terkemuka di Indonesia yang berkomitmen meningkatkan kesehatan untuk kehidupan yang lebih baik sejak 1966.
+          </p>
+          <p class="text-xs text-slate-400">
+            Gedung Kalbe, Jl. Let. Jend. Suprapto Kav. 4, Cempaka Putih, Jakarta 10510.
+          </p>
+        </div>
+
+        <!-- Site Pages -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Navigasi Halaman</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-white transition duration-150">Home</a></li>
+            <li><a href="biodata.html" class="hover:text-white transition duration-150">Biodata</a></li>
+            <li><a href="contact_us.html" class="hover:text-white transition duration-150">Contact Us</a></li>
+            <li><a href="posts.html" class="hover:text-white transition duration-150">Posts</a></li>
+            <li><a href="freepage.html" class="hover:text-white transition duration-150">Free Page</a></li>
+          </ul>
+        </div>
+
+        <!-- External Links -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Tautan Akademik &amp; Referensi</h3>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition duration-150">
+                FTI UNAI Website &nearr;
+              </a>
+            </li>
+            <li>
+              <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition duration-150">
+                UNAI Official Website &nearr;
+              </a>
+            </li>
+            <li>
+              <a href="https://www.kalbe.co.id/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150">
+                Sumber Referensi: kalbe.co.id &nearr;
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Developer Credit -->
+        <div class="space-y-2 text-sm">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Informasi Pengembang</h3>
+          <p class="font-semibold text-white">Ori Fritz Herbert Silaban</p>
+          <p class="text-xs text-slate-400">NIM: 2581037 - Teknik Informatika (FTI UNAI)</p>
+          <p class="text-xs text-slate-400">Final Project Pemrograman Web 1</p>
+          <p class="text-xs text-emerald-300">fritzzsilaban.site</p>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 PT Kalbe Farma Tbk - Replikasi Tampilan untuk Tugas Akhir Pemrograman Web 1.</p>
+        <p>Ori Fritz Herbert Silaban (2581037)</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

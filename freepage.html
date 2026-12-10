@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Page - PT Kalbe Farma Tbk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            kalbe: {
+              green: '#007A37',
+              dark: '#005A28',
+              deep: '#00421D',
+              lime: '#6BBF2B',
+              tint: '#F2F8F4',
+              border: '#D6E6DC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-kalbe-deep text-white text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3 text-slate-200">
+        <span class="font-semibold text-white">PT Kalbe Farma Tbk (IDX: KLBF)</span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline">Innovation for a Better Life</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-200 hover:text-white transition duration-150">
+          FTI UNAI &nearr;
+        </a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="font-medium text-emerald-200 hover:text-white transition duration-150">
+          UNAI Website &nearr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Corporate Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Official Kalbe Logo Image -->
+        <a href="index.html" class="flex items-center focus:outline-none focus:ring-2 focus:ring-kalbe-green rounded">
+          <img src="images/logo-kalbe.png" alt="Logo PT Kalbe Farma Tbk" class="h-10 sm:h-11 md:h-12 w-auto object-contain" />
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-4 lg:gap-6">
+          <a href="index.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+            Home
+          </a>
+          <a href="biodata.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+            Biodata
+          </a>
+          <a href="contact_us.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+            Contact Us
+          </a>
+          <a href="posts.html" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-kalbe-green border-b-2 border-transparent hover:border-slate-300 transition duration-150">
+            Posts
+          </a>
+          <a href="freepage.html" aria-current="page" class="px-3 py-2 text-sm font-bold text-kalbe-green border-b-2 border-kalbe-green transition duration-150">
+            Free Page
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu navigasi"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-700 hover:text-kalbe-green hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-kalbe-green">
+          <svg id="icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1">
+      <a href="index.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+        Home
+      </a>
+      <a href="biodata.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+        Biodata
+      </a>
+      <a href="contact_us.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+        Contact Us
+      </a>
+      <a href="posts.html" class="block px-3 py-2.5 rounded-md text-sm font-medium text-slate-700 hover:text-kalbe-green hover:bg-slate-50 transition duration-150">
+        Posts
+      </a>
+      <a href="freepage.html" aria-current="page" class="block px-3 py-2.5 rounded-md text-sm font-bold text-kalbe-green bg-kalbe-tint">
+        Free Page
+      </a>
+      <div class="pt-3 mt-2 border-t border-slate-100 flex items-center gap-4 px-3">
+        <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-kalbe-green hover:underline">FTI UNAI &nearr;</a>
+        <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-kalbe-green hover:underline">UNAI Website &nearr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-10 sm:py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="space-y-1.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Health &amp; Developer Showcase</p>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Kalkulator Kesehatan &amp; Portofolio Proyek</h1>
+        <p class="text-sm text-slate-600">
+          Alat hitung indeks massa tubuh (BMI) sederhana yang selaras dengan tema kesehatan Kalbe, disertai daftar proyek kuliah dan lokasi kantor pusat.
+        </p>
+      </div>
+
+      <!-- BMI & Hydration Calculator -->
+      <section class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-4">
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900">Kalkulator BMI &amp; Kebutuhan Air Harian</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Masukkan berat badan dan tinggi badan Anda untuk mengetahui estimasi indeks massa tubuh serta kebutuhan cairan harian.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="calc-weight" class="block text-xs font-semibold text-slate-700 mb-1">Berat Badan (kg)</label>
+                <input type="number" id="calc-weight" min="20" max="250" value="65"
+                  class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green" />
+              </div>
+              <div>
+                <label for="calc-height" class="block text-xs font-semibold text-slate-700 mb-1">Tinggi Badan (cm)</label>
+                <input type="number" id="calc-height" min="100" max="230" value="172"
+                  class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-kalbe-green focus:border-kalbe-green" />
+              </div>
+            </div>
+            <button type="button" id="calculate-health-btn"
+              class="px-5 py-2.5 rounded-lg bg-kalbe-green hover:bg-kalbe-dark text-white text-sm font-semibold transition duration-150">
+              Hitung Sekarang
+            </button>
+          </div>
+
+          <div class="lg:col-span-6 bg-kalbe-tint border border-kalbe-border rounded-xl p-6 space-y-4">
+            <div class="flex items-center justify-between border-b border-kalbe-border pb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-kalbe-green">Hasil Perhitungan</span>
+              <span id="bmi-badge" class="px-2.5 py-0.5 rounded bg-kalbe-green text-white text-xs font-semibold">Normal</span>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white rounded-lg p-4 border border-slate-200">
+                <p class="text-xs text-slate-500">Skor BMI</p>
+                <p id="bmi-score" class="text-2xl font-extrabold text-slate-900 mt-1">22.0</p>
+              </div>
+              <div class="bg-white rounded-lg p-4 border border-slate-200">
+                <p class="text-xs text-slate-500">Target Air Minum</p>
+                <p id="water-intake" class="text-2xl font-extrabold text-kalbe-green mt-1">2.1 L</p>
+              </div>
+            </div>
+            <p id="bmi-advice" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Berat badan Anda berada pada kategori ideal. Jaga pola makan seimbang, cukup minum air putih, dan rutin berolahraga.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mini Portfolio -->
+      <section class="space-y-4">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900">Proyek Kuliah FTI UNAI</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-lg border border-slate-200 p-5 space-y-2">
+            <span class="text-xs font-semibold text-kalbe-green uppercase">Sistem Basis Data (MySQL)</span>
+            <h3 class="text-base font-bold text-slate-900">Sistem Penjadwalan Kebersihan Ruang Kelas</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Perancangan ERD, normalisasi tabel, dan relasi SQL untuk mencatat jadwal pembersihan ruang kelas di lingkungan kampus.
+            </p>
+          </article>
+
+          <article class="bg-white rounded-lg border border-slate-200 p-5 space-y-2">
+            <span class="text-xs font-semibold text-kalbe-green uppercase">Pemrograman Berorientasi Objek</span>
+            <h3 class="text-base font-bold text-slate-900">Refactoring Prinsip SOLID (Java)</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Penerapan Single Responsibility, Open/Closed, dan Dependency Inversion pada studi kasus sistem transaksi toko buku.
+            </p>
+          </article>
+
+          <article class="bg-white rounded-lg border border-slate-200 p-5 space-y-2">
+            <span class="text-xs font-semibold text-kalbe-green uppercase">Pemrograman Web &amp; Deployment</span>
+            <h3 class="text-base font-bold text-slate-900">Website Biodata &amp; Portofolio Pribadi</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Pembuatan halaman profil web responsif menggunakan HTML, CSS, dan Tailwind CSS yang di-deploy ke Vercel dengan custom domain fritzzsilaban.site.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Office Location Map -->
+      <section class="bg-white rounded-xl border border-slate-200 p-6 space-y-3 shadow-sm">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold text-slate-900">Lokasi Kantor Pusat PT Kalbe Farma Tbk</h2>
+          <p class="text-xs sm:text-sm text-slate-500">Jl. Let. Jend. Suprapto Kav. 4, Cempaka Putih, Jakarta Pusat</p>
+        </div>
+        <div class="w-full h-64 sm:h-80 rounded-lg overflow-hidden border border-slate-200">
+          <iframe
+            title="Peta Lokasi Kantor Pusat PT Kalbe Farma Tbk"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=106.8650%2C-6.1780%2C106.8780%2C-6.1680&amp;layer=mapnik&amp;marker=-6.1731%2C106.8715">
+          </iframe>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const weightInput = document.getElementById('calc-weight');
+      const heightInput = document.getElementById('calc-height');
+      const calcBtn = document.getElementById('calculate-health-btn');
+
+      const bmiScoreEl = document.getElementById('bmi-score');
+      const bmiBadgeEl = document.getElementById('bmi-badge');
+      const waterEl = document.getElementById('water-intake');
+      const adviceEl = document.getElementById('bmi-advice');
+
+      function updateHealthMetrics() {
+        const weight = parseFloat(weightInput.value);
+        const heightCm = parseFloat(heightInput.value);
+
+        if (!weight || !heightCm || weight <= 0 || heightCm <= 0) {
+          bmiScoreEl.textContent = '-';
+          bmiBadgeEl.textContent = 'Invalid';
+          waterEl.textContent = '-';
+          adviceEl.textContent = 'Masukkan berat badan dan tinggi badan yang valid.';
+          return;
+        }
+
+        const heightM = heightCm / 100;
+        const bmi = weight / (heightM * heightM);
+        const waterLiters = (weight * 0.033).toFixed(1);
+
+        bmiScoreEl.textContent = bmi.toFixed(1);
+        waterEl.textContent = waterLiters + ' L';
+
+        if (bmi < 18.5) {
+          bmiBadgeEl.textContent = 'Underweight';
+          adviceEl.textContent = 'Indeks massa tubuh berada di bawah rentang ideal. Perhatikan asupan nutrisi dan kalori harian.';
+        } else if (bmi < 25) {
+          bmiBadgeEl.textContent = 'Normal';
+          adviceEl.textContent = 'Berat badan Anda berada pada kategori ideal. Jaga pola makan seimbang, cukup minum air putih, dan rutin berolahraga.';
+        } else if (bmi < 30) {
+          bmiBadgeEl.textContent = 'Overweight';
+          adviceEl.textContent = 'Indeks massa tubuh sedikit di atas rentang ideal. Imbangi dengan aktivitas fisik teratur seperti lari atau basket.';
+        } else {
+          bmiBadgeEl.textContent = 'Obesitas';
+          adviceEl.textContent = 'Disarankan berkonsultasi dengan tenaga kesehatan untuk mengatur pola makan dan aktivitas fisik bertahap.';
+        }
+      }
+
+      calcBtn.addEventListener('click', updateHealthMetrics);
+    });
+  </script>
+
+  <!-- Corporate Footer -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <img src="images/logo-kalbe-white.png" alt="PT Kalbe Farma Tbk" class="h-10 w-auto object-contain" />
+          <p class="text-sm text-slate-400 leading-relaxed pt-1">
+            Perusahaan layanan kesehatan terkemuka di Indonesia yang berkomitmen meningkatkan kesehatan untuk kehidupan yang lebih baik sejak 1966.
+          </p>
+          <p class="text-xs text-slate-400">
+            Gedung Kalbe, Jl. Let. Jend. Suprapto Kav. 4, Cempaka Putih, Jakarta 10510.
+          </p>
+        </div>
+
+        <!-- Site Pages -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Navigasi Halaman</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-white transition duration-150">Home</a></li>
+            <li><a href="biodata.html" class="hover:text-white transition duration-150">Biodata</a></li>
+            <li><a href="contact_us.html" class="hover:text-white transition duration-150">Contact Us</a></li>
+            <li><a href="posts.html" class="hover:text-white transition duration-150">Posts</a></li>
+            <li><a href="freepage.html" class="hover:text-white transition duration-150">Free Page</a></li>
+          </ul>
+        </div>
+
+        <!-- External Links -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Tautan Akademik &amp; Referensi</h3>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition duration-150">
+                FTI UNAI Website &nearr;
+              </a>
+            </li>
+            <li>
+              <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition duration-150">
+                UNAI Official Website &nearr;
+              </a>
+            </li>
+            <li>
+              <a href="https://www.kalbe.co.id/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150">
+                Sumber Referensi: kalbe.co.id &nearr;
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Developer Credit -->
+        <div class="space-y-2 text-sm">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Informasi Pengembang</h3>
+          <p class="font-semibold text-white">Ori Fritz Herbert Silaban</p>
+          <p class="text-xs text-slate-400">NIM: 2581037 - Teknik Informatika (FTI UNAI)</p>
+          <p class="text-xs text-slate-400">Final Project Pemrograman Web 1</p>
+          <p class="text-xs text-emerald-300">fritzzsilaban.site</p>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 PT Kalbe Farma Tbk - Replikasi Tampilan untuk Tugas Akhir Pemrograman Web 1.</p>
+        <p>Ori Fritz Herbert Silaban (2581037)</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
